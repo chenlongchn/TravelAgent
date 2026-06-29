@@ -1,0 +1,34 @@
+{
+  "servers": {
+    "weather": {
+      "command": "python",
+      "args": ["-m", "servers.weather.server"],
+      "cwd": ".",
+      "description": "查询目的地天气(Open-Meteo 真实 API)"
+    },
+    "train_ticket": {
+      "command": "python",
+      "args": ["-m", "servers.train_ticket.server"],
+      "cwd": ".",
+      "description": "查询火车票(模拟数据)"
+    },
+    "flight": {
+      "command": "python",
+      "args": ["-m", "servers.flight.server"],
+      "cwd": ".",
+      "description": "查询机票(模拟数据)"
+    },
+    "price_analysis": {
+      "command": "python",
+      "args": ["-m", "servers.price_analysis.server"],
+      "cwd": ".",
+      "description": "对机票/火车票/酒店做价格对比(模拟逻辑)"
+    },
+    "hotel": {
+      "command": "python",
+      "args": ["-m", "servers.hotel.server"],
+      "cwd": ".",
+      "description": "查询酒店(模拟数据)"
+    }
+  }
+}
